@@ -37,3 +37,17 @@ Eine quadratische Grundplatte mit acht Gleisabgängen und einem eingelassenen Dr
 
 - In den FreeCAD-Dateien sind die Teile so modelliert, wie sie zusammengebaut liegen, aber auf dem Kopf (Noppen zeigen nach −Z). Die Bilder zeigen sie umgedreht, also so, wie sie benutzt werden.
 - Die Einzelbilder sind nicht maßstäblich. Die Größen stehen in der Tabelle oben.
+
+## Lizenz
+
+© 2026 Timo Klein
+
+Konstruktion (FCStd, STL, 3MF), Bilder und Dokumentation stehen unter der Lizenz [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.de), siehe [`LICENSE`](LICENSE).
+
+Du darfst das Projekt nachbauen, verändern und weitergeben, **aber nicht kommerziell nutzen**. Dazu gehört auch, dass du keine gedruckten Teile oder fertigen Drehscheiben verkaufen darfst. Bei jeder Weitergabe musst du den Urheber nennen, zum Beispiel so:
+
+> Lok-Drehscheibe von Timo Klein, CC BY-NC 4.0, mit Link auf dieses Projekt
+
+Bei geänderten Versionen musst du angeben, dass sie verändert wurden. Für eine kommerzielle Nutzung frag bitte beim Autor nach.
+
+**Kontakt:** [info@etechnik-klein.de](mailto:info@etechnik-klein.de)
